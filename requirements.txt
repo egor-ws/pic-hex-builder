@@ -1,0 +1,3 @@
+PySimpleGUI4
+pyinstaller>=6.0.0
+psgdnd
